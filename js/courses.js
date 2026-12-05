@@ -30,6 +30,7 @@
     ["Git and GitHub for beginners","1h course","b","Version control basics (subject line only).",null],
     ["Learn Python interactively","4h course","b","Build a series of projects as you learn.",FCC+"learn-python-interactively/"],
     ["Learn Python by coding six projects","9h course","b","Hands-on beginner Python.",FCC+"a-beginner-s-guide-to-python-hands-on-projects-to-get-you-coding/"],
+    ["How to Build a Secure Password Generator with Python","1 min read","b","Short, well-explained beginner Python tutorial on generating secure passwords.",FCC+"how-to-build-a-secure-password-generator-with-python/","2026-12-05"],
     ["JavaScript fundamentals","9h course","b","(subject line only)",null],
     ["IT fundamentals","13h course","b","Hardware, networking, security, databases, DNS, cloud, Git, Linux.",FCC+"learn-hardware-cloud-devops-networking-security-databases-dns-git-and-linux/"]]},
    {name:"Core back-end",items:[
@@ -54,6 +55,7 @@
     ["Systems Design concepts","3h course","i","5-step framework with Spotify, Booking.com, WhatsApp case studies.",FCC+"learn-how-to-design-software-systems-like-a-senior-engineer-in-our-new-course/"],
     ["How large-scale platforms handle millions of daily transactions","20 min read","i","Load balancers, caching, async work, idempotency.",FCC+"how-large-scale-platforms-handle-millions-of-daily-transactions/"]]},
    {name:"Security",items:[
+    ["Learn Cybersecurity for Back-End Developers","5h course","i","Harden servers and defend against common attacks: threat modeling, rate limiting, OWASP and more.",FCC+"learn-cybersecurity-for-back-end-developers/","2026-12-05"],
     ["OWASP API Security Top 10","40 min read","i","Anatomy of common API vulnerabilities.",FCC+"engineering-anatomy-of-api-vulnerabilities-owasp-api-security-top-10/"],
     ["Secure by design","45 min read","i","Threat modeling, CORS, DB security, logging.",FCC+"secure-by-design-engineer-security-into-architecture-before-writing-code/"],
     ["Zero to Root: real-world penetration testing","2h course","i","How security researchers actually break into systems.",FCC+"learn-real-world-penetration-testing-hands-on-ethical-hacking-crash-course/"],
@@ -160,8 +162,9 @@
   ]}
   ];
 
-  const lastUpdated = "2026-11-21";
+  const lastUpdated = "2026-12-05";
   const updates = [
+    { date: "2026-12-05", subject: "Learn Back End Cybersecurity [Free 5-hour YouTube developer course]", courses: ["Learn Cybersecurity for Back-End Developers", "How to Build a Secure Password Generator with Python"] },
     { date: "2026-11-21", subject: "Learn Python visually [free 2-hour course on data structures]", courses: ["Learn Data Structures and Algorithms in Python with Visualizations"] },
     { date: "2026-11-13", subject: "Learn how to build games [Free 10-hour game dev course where you code your own dungeon crawler]", courses: ["Learn agentic coding with Codex (AI coding agents)","How to use shadcn/ui in React Native applications (full handbook)","Godot 4 roguelike course: build a complete top-down action game"] },
     { date: "2026-11-07", subject: "Site launched", courses: [] }
