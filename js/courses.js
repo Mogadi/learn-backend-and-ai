@@ -85,6 +85,7 @@
     ["Claude Code for Beginners","4h course","b","Setup, scaffolding, debugging, multi-file navigation.",FCC+"claude-code-for-beginners/"],
     ["Claude Code in 90 minutes","90 min course","b","Setup, context, agent workflows.",FCC+"claude-code-full-course/"],
     ["AI Agents for Beginners","3h course","b","Structured JSON output, guardrails, sandboxing.",FCC+"ai-agents-for-beginners/"],
+    ["AI Agents for Beginners: From Architecture to a Working Sales Lead Enrichment Agent","1h video course by Beau Carnes","b","How agentic loops work, how agents \"think\", and how they use tools to get things done; built for developers.",FCC+"ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/","2026-12-11"],
     ["OpenAI Codex crash course","1h course","b","Build a voice-controlled Flappy Bird game.",FCC+"openai-codex-crash-course/"],
     ["How AI systems work (Python ML)","2h course","b","(subject line only)",null],
     ["Math that powers AI systems","book","b","(subject line only)",null],
@@ -100,7 +101,8 @@
     ["AI-assisted app dev with Muse Code","3h course","i","Go backend, SQLite, Docker.",FCC+"build-ai-agents-apis-and-full-stack-apps-with-meta-muse-code-muse-spark/"],
     ["Code your own MCP server with Python","1h course","i","(subject line only)",null],
     ["MCP server with TypeScript","handbook","i","(subject line only)",null],
-    ["AI Agents with LangChain and LangGraph","3h course","i","(subject line only)",null]]},
+    ["AI Agents with LangChain and LangGraph","3h course","i","(subject line only)",null],
+    ["The Math Behind Using LoRA to Fine-Tune LLMs","deep-dive article","i","How Low-Rank Adaptation (LoRA) works and how to use it to fine-tune an off-the-shelf model.",FCC+"the-math-behind-using-lora-to-fine-tune-llms/","2026-12-11"]]},
    {name:"Advanced (much later)",items:[
     ["Agentic Design Patterns (Claude Certified Architect)","13h course","a","",FCC+"claude-certified-architect-foundations-prep-for-anthropic-s-new-certification-exam"],
     ["LangChain and LangGraph agents","24h course","a","",FCC+"agentic-ai-using-langgraph-build-ai-agents-automate-workflows/"],
@@ -162,8 +164,9 @@
   ]}
   ];
 
-  const lastUpdated = "2026-12-05";
+  const lastUpdated = "2026-12-11";
   const updates = [
+    { date: "2026-12-11", subject: "Learn how agents \"think\" and use tools [Free 1-hour YouTube course for developers]", courses: ["AI Agents for Beginners: From Architecture to a Working Sales Lead Enrichment Agent", "The Math Behind Using LoRA to Fine-Tune LLMs"] },
     { date: "2026-12-05", subject: "Learn Back End Cybersecurity [Free 5-hour YouTube developer course]", courses: ["Learn Cybersecurity for Back-End Developers", "How to Build a Secure Password Generator with Python"] },
     { date: "2026-11-21", subject: "Learn Python visually [free 2-hour course on data structures]", courses: ["Learn Data Structures and Algorithms in Python with Visualizations"] },
     { date: "2026-11-13", subject: "Learn how to build games [Free 10-hour game dev course where you code your own dungeon crawler]", courses: ["Learn agentic coding with Codex (AI coding agents)","How to use shadcn/ui in React Native applications (full handbook)","Godot 4 roguelike course: build a complete top-down action game"] },
