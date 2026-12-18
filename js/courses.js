@@ -86,6 +86,7 @@
     ["Claude Code in 90 minutes","90 min course","b","Setup, context, agent workflows.",FCC+"claude-code-full-course/"],
     ["AI Agents for Beginners","3h course","b","Structured JSON output, guardrails, sandboxing.",FCC+"ai-agents-for-beginners/"],
     ["AI Agents for Beginners: From Architecture to a Working Sales Lead Enrichment Agent","1h video course by Beau Carnes","b","How agentic loops work, how agents \"think\", and how they use tools to get things done; built for developers.",FCC+"ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/","2026-12-11"],
+    ["Build AI Agents from Scratch with JavaScript","3h course","b","Build your own AI agent from scratch with JavaScript and the OpenAI API: code the core agent loop by hand, set up a tool schema, and handle failures.",FCC+"build-ai-agents-from-scratch-with-javascript/","2026-12-18"],
     ["OpenAI Codex crash course","1h course","b","Build a voice-controlled Flappy Bird game.",FCC+"openai-codex-crash-course/"],
     ["How AI systems work (Python ML)","2h course","b","(subject line only)",null],
     ["Math that powers AI systems","book","b","(subject line only)",null],
@@ -164,8 +165,9 @@
   ]}
   ];
 
-  const lastUpdated = "2026-12-11";
+  const lastUpdated = "2026-12-18";
   const updates = [
+    { date: "2026-12-18", subject: "Learn how to build your own agent from scratch [Free 3-hour JavaScript course]", courses: ["Build AI Agents from Scratch with JavaScript"] },
     { date: "2026-12-11", subject: "Learn how agents \"think\" and use tools [Free 1-hour YouTube course for developers]", courses: ["AI Agents for Beginners: From Architecture to a Working Sales Lead Enrichment Agent", "The Math Behind Using LoRA to Fine-Tune LLMs"] },
     { date: "2026-12-05", subject: "Learn Back End Cybersecurity [Free 5-hour YouTube developer course]", courses: ["Learn Cybersecurity for Back-End Developers", "How to Build a Secure Password Generator with Python"] },
     { date: "2026-11-21", subject: "Learn Python visually [free 2-hour course on data structures]", courses: ["Learn Data Structures and Algorithms in Python with Visualizations"] },
